@@ -1,4 +1,4 @@
-
+```
 usage: Collections of command-line functions to perform common pre-processing and analysis functions.
        [-h]
        {getchr,sampfa,exseq,getscaf,seqsize,filsize,subnuc,basrat,genome_ranges,get_homopoly,asstat,shannon,fachrid,faline,bamcov,pbamrc,splitbam,mapbp,bam2coords,ppileup,runsyri,syriidx,plthist,plotal,pltbar,asmreads,gfatofa,gfftrans,gffsort,vcfdp,getcol,smprow}
@@ -43,3 +43,4 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
+```
